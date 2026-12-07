@@ -69,6 +69,7 @@ src/
     ambient.frag.glsl  Background particles and haze
 ```
 <img width="1917" height="811" alt="image" src="https://github.com/user-attachments/assets/3792a6c2-cc14-44b3-a07c-50e9e7ef2ecf" />
+<img width="1917" height="830" alt="image" src="https://github.com/user-attachments/assets/7fb91d50-fbbe-44ea-b3da-ebc87e6baf13" />
 
 
 ## Tech stack
