@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Awakening</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="status" class="pill">
+    <div id="dot"></div>
+    <span id="stxt">LOOKING FOR EYES</span>
+  </div>
+
+  <div id="title">AWAKENING</div>
+  <div id="segs" aria-label="Cycle progress"></div>
+  <div id="sub">
+    <span id="phase">WAITING FOR EYES</span>
+    <b id="loop">10 s LOOP</b>
+  </div>
+
+  <div id="stats">
+    <div class="chip pill"><span>EYE L</span><b id="sL">0%</b></div>
+    <div class="chip pill"><span>EYE R</span><b id="sR">0%</b></div>
+    <div class="chip pill"><span>GAZE</span><b id="sG">0.0, 0.0</b></div>
+    <div class="chip pill"><span>TIMER</span><b id="sT">0.0 s</b></div>
+    <div class="chip pill"><span>MORPH</span><b id="sM">0%</b></div>
+    <div class="chip pill"><span>INPUT</span><b id="sI">—</b></div>
+  </div>
+
+  <div id="cam">
+    <video id="v" playsinline muted></video>
+    <canvas id="ov"></canvas>
+  </div>
+
+  <div id="btns">
+    <button type="button" class="btn pill" id="bR" title="Restart cycle (R / 1)">RESTART</button>
+    <button type="button" class="btn pill" id="bS" title="Jump to Sharingan (1.6 s)">SHARINGAN</button>
+    <button type="button" class="btn pill" id="bN" title="Jump to Rinnegan (2)">RINNEGAN</button>
+    <button type="button" class="btn pill" id="bF" title="Toggle fullscreen (F)">FULL</button>
+    <button type="button" class="btn pill on" id="bC" title="Toggle camera preview (C)">CAM</button>
+  </div>
+
+  <div id="msg">ALLOW CAMERA…</div>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh@0.4.1633559619/face_mesh.js"
+    crossorigin="anonymous"
+  ></script>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

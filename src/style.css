@@ -1,0 +1,270 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #000;
+  overflow: hidden;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #9fb0d0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+canvas {
+  display: block;
+}
+
+.pill {
+  background: rgba(10, 16, 32, 0.72);
+  border: 1px solid rgba(90, 120, 190, 0.35);
+  border-radius: 999px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+#status {
+  position: fixed;
+  left: 18px;
+  top: 18px;
+  padding: 12px 22px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  font-size: 13px;
+  color: #e8eeff;
+  z-index: 10;
+}
+
+#dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #e33;
+  box-shadow: 0 0 10px currentColor;
+  color: #e33;
+  transition: background 0.3s, color 0.3s;
+}
+
+#title {
+  position: fixed;
+  left: 18px;
+  top: 86px;
+  font-size: 26px;
+  font-weight: 300;
+  letter-spacing: 0.32em;
+  color: #aab8d8;
+  z-index: 10;
+}
+
+#segs {
+  position: fixed;
+  left: 18px;
+  top: 128px;
+  display: flex;
+  gap: 6px;
+  z-index: 10;
+}
+
+#segs i {
+  display: block;
+  width: 22px;
+  height: 4px;
+  border-radius: 3px;
+  background: rgba(120, 140, 190, 0.25);
+  transition: background 0.3s, box-shadow 0.3s;
+}
+
+#segs i.on {
+  background: #8fb0ff;
+  box-shadow: 0 0 8px #6a8cff;
+}
+
+#sub {
+  position: fixed;
+  left: 18px;
+  top: 146px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  z-index: 10;
+}
+
+#sub b {
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 8px;
+  background: rgba(20, 34, 64, 0.9);
+  border: 1px solid rgba(90, 120, 190, 0.4);
+  color: #cfe0ff;
+}
+
+#stats {
+  position: fixed;
+  left: 18px;
+  bottom: 18px;
+  display: grid;
+  grid-template-columns: 150px 150px;
+  gap: 8px;
+  z-index: 10;
+}
+
+.chip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px 14px;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+}
+
+.chip span {
+  color: #7f90b4;
+}
+
+.chip b {
+  color: #e8eeff;
+  font-weight: 700;
+}
+
+#cam {
+  position: fixed;
+  right: 18px;
+  bottom: 68px;
+  width: 190px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 2px solid rgba(130, 160, 230, 0.55);
+  box-shadow: 0 0 24px rgba(80, 110, 200, 0.35);
+  background: #000;
+  z-index: 10;
+}
+
+#cam video,
+#cam canvas {
+  display: block;
+  width: 100%;
+  transform: scaleX(-1);
+}
+
+#cam canvas {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+
+#btns {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  z-index: 10;
+}
+
+.btn {
+  padding: 10px 16px;
+  font: 700 12px "Segoe UI", system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.12em;
+  color: #b9c7e6;
+  cursor: pointer;
+  outline: none;
+  transition: color 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover,
+.btn.on {
+  color: #fff;
+  border-color: #7fa4ff;
+  box-shadow: 0 0 12px rgba(100, 140, 255, 0.5);
+}
+
+#msg {
+  position: fixed;
+  top: 44%;
+  left: 16px;
+  right: 16px;
+  text-align: center;
+  letter-spacing: 0.4em;
+  font-size: 13px;
+  color: #7a2a2a;
+  text-shadow: 0 0 12px #f00;
+  transition: opacity 1.2s;
+  pointer-events: none;
+  z-index: 5;
+}
+
+@media (max-width: 820px) {
+  #status {
+    left: 12px;
+    top: 12px;
+    padding: 9px 16px;
+    font-size: 11px;
+  }
+
+  #title {
+    left: 12px;
+    top: 66px;
+    font-size: 20px;
+    letter-spacing: 0.26em;
+  }
+
+  #segs {
+    left: 12px;
+    top: 100px;
+    gap: 4px;
+  }
+
+  #segs i {
+    width: 16px;
+  }
+
+  #sub {
+    left: 12px;
+    top: 114px;
+    font-size: 11px;
+  }
+
+  #btns {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .btn {
+    padding: 8px 11px;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+  }
+
+  #stats {
+    left: 12px;
+    bottom: 96px;
+    grid-template-columns: 112px 112px;
+    gap: 6px;
+  }
+
+  .chip {
+    padding: 5px 10px;
+    font-size: 10px;
+  }
+
+  #cam {
+    right: 12px;
+    bottom: 96px;
+    width: 118px;
+    border-radius: 14px;
+  }
+
+  #msg {
+    letter-spacing: 0.25em;
+    font-size: 11px;
+  }
+}
